@@ -1,0 +1,138 @@
+import { motion } from 'framer-motion';
+import {
+  SiPython, SiCplusplus, SiMysql,
+  SiNumpy, SiPandas, SiScikitlearn, SiC, SiOpencv,
+  SiReact, SiFastapi, SiGit, SiGithub, SiFirebase,
+  SiJupyter, SiLinux, SiDocker,
+} from 'react-icons/si';
+import { FaJava } from 'react-icons/fa';
+import { Brain, BarChart3, Globe, Wrench, Code2 } from 'lucide-react';
+
+const skillCategories = [
+  {
+    title: 'Programming',
+    icon: Brain,
+    color: '#0ea5e9',
+    skills: [
+      { name: 'Python', icon: SiPython },
+      { name: 'C++', icon: SiCplusplus },
+      { name: 'Java', icon: FaJava },
+      { name: 'SQL', icon: SiMysql },
+      { name: 'C', icon: SiC },
+    ],
+  },
+  {
+    title: 'AI / ML',
+    icon: BarChart3,
+    color: '#8b5cf6',
+    skills: [
+      { name: 'NumPy', icon: SiNumpy },
+      { name: 'Pandas', icon: SiPandas },
+      { name: 'Scikit-learn', icon: SiScikitlearn },
+      { name: 'OpenCV', icon: SiOpencv },
+      { name: 'Machine Learning', icon: Brain },
+      { name: 'Data Analysis', icon: BarChart3 },
+    ],
+  },
+  {
+    title: 'Development',
+    icon: Globe,
+    color: '#06b6d4',
+    skills: [
+      { name: 'React', icon: SiReact },
+      { name: 'FastAPI', icon: SiFastapi },
+      { name: 'Git & GitHub', icon: SiGit },
+      { name: 'APIs', icon: Globe },
+      { name: 'Firebase', icon: SiFirebase },
+    ],
+  },
+  {
+    title: 'Tools',
+    icon: Wrench,
+    color: '#f59e0b',
+    skills: [
+      { name: 'VS Code', icon: Code2 },
+      { name: 'Jupyter', icon: SiJupyter },
+      { name: 'Linux', icon: SiLinux },
+      { name: 'Docker', icon: SiDocker },
+    ],
+  },
+];
+
+export default function Skills() {
+  return (
+    <section id="skills" className="section-padding relative">
+      {/* Background accent */}
+      <div className="absolute top-0 right-0 w-[400px] h-[400px] rounded-full bg-secondary/3 blur-[150px] pointer-events-none" />
+
+      <div className="max-w-6xl mx-auto px-6 relative z-10">
+        {/* Header */}
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, margin: '-100px' }}
+          transition={{ duration: 0.6 }}
+          className="text-center mb-16"
+        >
+          <p className="text-primary font-mono text-sm mb-3 tracking-widest uppercase">
+            — Tech Stack
+          </p>
+          <h2 className="section-title gradient-text">Skills & Technologies</h2>
+          <p className="section-subtitle">
+            A constantly evolving toolkit spanning AI/ML, full-stack development, and beyond.
+          </p>
+        </motion.div>
+
+        {/* Skill Categories */}
+        <div className="grid sm:grid-cols-2 gap-6">
+          {skillCategories.map((category, catIdx) => (
+            <motion.div
+              key={category.title}
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, margin: '-50px' }}
+              transition={{ delay: catIdx * 0.15, duration: 0.5 }}
+              className="skill-card group"
+            >
+              {/* Category Header */}
+              <div className="flex items-center gap-3 mb-6">
+                <div
+                  className="w-10 h-10 rounded-lg flex items-center justify-center transition-transform duration-300 group-hover:scale-110"
+                  style={{ background: `${category.color}15` }}
+                >
+                  <category.icon size={20} style={{ color: category.color }} />
+                </div>
+                <h3 className="text-lg font-bold text-slate-200">
+                  {category.title}
+                </h3>
+              </div>
+
+              {/* Skills Grid */}
+              <div className="grid grid-cols-2 gap-3">
+                {category.skills.map((skill, i) => (
+                  <motion.div
+                    key={skill.name}
+                    initial={{ opacity: 0, scale: 0.8 }}
+                    whileInView={{ opacity: 1, scale: 1 }}
+                    viewport={{ once: true }}
+                    transition={{ delay: catIdx * 0.1 + i * 0.05, duration: 0.3 }}
+                    className="flex items-center gap-2.5 p-2.5 rounded-lg hover:bg-white/5 transition-all duration-300 group/skill"
+                  >
+                    <skill.icon
+                      size={18}
+                      className="text-slate-500 group-hover/skill:text-slate-300 transition-colors"
+                      style={{ minWidth: 18 }}
+                    />
+                    <span className="text-sm text-slate-400 group-hover/skill:text-slate-200 transition-colors font-medium">
+                      {skill.name}
+                    </span>
+                  </motion.div>
+                ))}
+              </div>
+            </motion.div>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
