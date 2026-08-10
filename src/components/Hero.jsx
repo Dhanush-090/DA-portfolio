@@ -25,7 +25,7 @@ export default function Hero() {
 
       {/* Content */}
       <div className="relative z-10 w-full max-w-6xl mx-auto px-6">
-        <div className="flex flex-col md:flex-row items-center justify-center gap-10 md:gap-16">
+        <div className="flex flex-col md:flex-row items-center justify-center gap-8 md:gap-12">
 
           {/* Profile Photo - Left */}
           <motion.div
@@ -35,7 +35,7 @@ export default function Hero() {
             className="flex-shrink-0"
           >
             <div className="relative">
-              <div className="w-48 h-48 md:w-60 md:h-60 rounded-full overflow-hidden border-2 border-primary/40 shadow-2xl">
+              <div className="w-40 h-40 md:w-52 md:h-52 rounded-full overflow-hidden border-2 border-primary/40 shadow-2xl">
                 <img
                   src="/DA_image.jpeg"
                   alt="Dhanush Ananda"
@@ -69,7 +69,7 @@ export default function Hero() {
               initial={{ opacity: 0, y: 30 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.4, duration: 0.7 }}
-              className="text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-black tracking-tight mb-6 leading-[1.1]"
+              className="text-5xl sm:text-6xl md:text-6xl lg:text-7xl font-black tracking-tight mb-6 leading-[1.1]"
             >
               <span className="text-slate-100">Hi, I'm </span>
               <br />
