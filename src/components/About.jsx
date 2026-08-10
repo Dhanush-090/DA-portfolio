@@ -2,10 +2,10 @@ import { motion } from 'framer-motion';
 import { Code2, Brain, Lightbulb, Rocket } from 'lucide-react';
 
 const highlights = [
-  { icon: Brain, label: 'AI/ML Focus', color: '#0ea5e9' },
-  { icon: Code2, label: 'Full Stack', color: '#8b5cf6' },
+  { icon: Brain, label: 'AI/ML Engineer', color: '#0ea5e9' },
+  { icon: Code2, label: 'Full Stack Developer', color: '#8b5cf6' },
   { icon: Lightbulb, label: 'Problem Solver', color: '#06b6d4' },
-  { icon: Rocket, label: 'Startup Mindset', color: '#f59e0b' },
+  { icon: Rocket, label: 'Hackathon Builder', color: '#f59e0b' },
 ];
 
 export default function About() {

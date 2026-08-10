@@ -100,7 +100,7 @@ export default function Hero() {
             className="btn-outline"
           >
             <Download size={18} />
-            Download Resume
+            My Resume
           </a>
           <button onClick={scrollToContact} className="btn-outline">
             <Send size={18} />

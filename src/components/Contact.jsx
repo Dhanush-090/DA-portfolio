@@ -11,12 +11,37 @@ export default function Contact() {
     setFormData({ ...formData, [e.target.name]: e.target.value });
   };
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
-    // In production, integrate with EmailJS, Formspree, etc.
-    setSubmitted(true);
-    setTimeout(() => setSubmitted(false), 4000);
-    setFormData({ name: '', email: '', message: '' });
+
+    const data = new FormData();
+    data.append('access_key', 'd452b5f9-7d65-4235-89c9-138fba3549a3');
+    data.append('subject', 'New Portfolio Contact Message');
+    data.append('from_name', formData.name);
+    data.append('email', formData.email);
+    data.append('message', formData.message);
+
+    try {
+      const response = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        body: data,
+      });
+
+      const result = await response.json();
+
+      if (result.success) {
+        setSubmitted(true);
+        setFormData({ name: '', email: '', message: '' });
+
+        setTimeout(() => {
+          setSubmitted(false);
+        }, 4000);
+      } else {
+        alert('Something went wrong. Please try again.');
+      }
+    } catch (error) {
+      alert('Unable to send message. Please try again.');
+    }
   };
 
   const socials = [
@@ -193,3 +218,6 @@ export default function Contact() {
     </section>
   );
 }
+
+
+
