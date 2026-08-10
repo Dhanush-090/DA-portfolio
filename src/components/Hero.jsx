@@ -95,7 +95,7 @@ export default function Hero() {
             <ArrowDown size={18} />
           </button>
           <a
-            href="/resume.pdf"
+            href="/My_resume.pdf"
             download
             className="btn-outline"
           >
