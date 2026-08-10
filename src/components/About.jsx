@@ -37,24 +37,24 @@ export default function About() {
           >
             <div className="glass rounded-2xl p-8">
               <p className="text-slate-300 leading-relaxed text-lg mb-4">
-                I'm a passionate <span className="text-primary font-semibold">AI/ML and Software Engineering</span> student 
-                driven by curiosity and a relentless desire to build technology that makes a real impact. I specialize in 
-                crafting intelligent solutions — from <span className="text-secondary font-semibold">machine learning models</span> to 
+                I'm a passionate <span className="text-primary font-semibold">AI/ML and Software Engineering</span> student
+                driven by curiosity and a relentless desire to build technology that makes a real impact. I specialize in
+                crafting intelligent solutions — from <span className="text-secondary font-semibold">machine learning models</span> to
                 full-stack applications — that solve real-world problems.
               </p>
               <p className="text-slate-400 leading-relaxed">
-                My journey spans hackathons, open-source contributions, and building scalable applications. I'm deeply 
-                interested in <span className="text-accent">artificial intelligence, data science, and startup innovation</span>. 
-                I believe in learning by doing — every project I undertake is a step toward creating impactful technology 
+                My journey spans hackathons, open-source contributions, and building scalable applications. I'm deeply
+                interested in <span className="text-accent">artificial intelligence, data science, and startup innovation</span>.
+                I believe in learning by doing — every project I undertake is a step toward creating impactful technology
                 products that can reach and transform millions of lives.
               </p>
             </div>
 
             <div className="glass rounded-2xl p-8">
               <p className="text-slate-400 leading-relaxed">
-                When I'm not coding, you'll find me exploring cutting-edge AI research papers, participating in hackathons, 
-                contributing to open-source projects, or ideating on the next big startup idea. I'm on a mission to bridge 
-                the gap between <span className="text-primary font-medium">advanced AI research</span> and 
+                When I'm not coding, you'll find me exploring cutting-edge AI research papers, participating in hackathons,
+                contributing to open-source projects, or ideating on the next big startup idea. I'm on a mission to bridge
+                the gap between <span className="text-primary font-medium">advanced AI research</span> and
                 <span className="text-secondary font-medium"> practical, user-facing products</span>.
               </p>
             </div>

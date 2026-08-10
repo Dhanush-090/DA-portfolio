@@ -20,10 +20,10 @@ export default function Contact() {
   };
 
   const socials = [
-    { icon: FaGithub, href: 'https://github.com/dhanushananda', label: 'GitHub', color: '#e2e8f0' },
-    { icon: FaLinkedinIn, href: 'https://linkedin.com/in/dhanushananda', label: 'LinkedIn', color: '#0077b5' },
-    { icon: FaTwitter, href: 'https://twitter.com/dhanushananda', label: 'Twitter/X', color: '#1da1f2' },
-    { icon: Mail, href: 'mailto:dhanush@example.com', label: 'Email', color: '#0ea5e9' },
+    { icon: FaGithub, href: 'https://github.com/Dhanush-090', label: 'GitHub', color: '#e2e8f0' },
+    { icon: FaLinkedinIn, href: 'https://www.linkedin.com/in/dhanush-ananda-31452432b/', label: 'LinkedIn', color: '#0077b5' },
+    { icon: FaTwitter, href: 'https://twitter.com/dhanupru7', label: 'Twitter/X', color: '#1da1f2' },
+    { icon: Mail, href: 'mailto:dhanushananda745@gmail.com', label: 'Email', color: '#0ea5e9' },
   ];
 
   return (
@@ -134,7 +134,7 @@ export default function Contact() {
                 </div>
                 <div>
                   <p className="text-sm text-slate-500">Email</p>
-                  <p className="text-sm text-slate-300 font-medium">dhanush@example.com</p>
+                  <p className="text-sm text-slate-300 font-medium">dhanushananda745@gmail.com</p>
                 </div>
               </div>
               <div className="flex items-center gap-3">
