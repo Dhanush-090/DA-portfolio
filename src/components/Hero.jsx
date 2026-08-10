@@ -24,89 +24,121 @@ export default function Hero() {
       <div className="absolute bottom-1/4 right-1/4 w-[400px] h-[400px] rounded-full bg-secondary/5 blur-[120px] pointer-events-none" />
 
       {/* Content */}
-      <div className="relative z-10 text-center px-6 max-w-4xl mx-auto">
-        {/* Badge */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ delay: 0.2, duration: 0.6 }}
-          className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass mb-8"
-        >
-          <span className="w-2 h-2 rounded-full bg-green-400 animate-pulse" />
-          <span className="text-sm text-slate-400 font-medium">
-            Open to Opportunities
-          </span>
-        </motion.div>
+      <div className="relative z-10 w-full max-w-6xl mx-auto px-6">
+        <div className="flex flex-col md:flex-row items-center justify-center gap-10 md:gap-16">
 
-        {/* Name */}
-        <motion.h1
-          initial={{ opacity: 0, y: 30 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ delay: 0.4, duration: 0.7 }}
-          className="text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-black tracking-tight mb-6 leading-[1.1]"
-        >
-          <span className="text-slate-100">Hi, I'm </span>
-          <br />
-          <span className="gradient-text">Dhanush Ananda</span>
-        </motion.h1>
-
-        {/* Typing Animation */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ delay: 0.7, duration: 0.6 }}
-          className="text-xl sm:text-2xl md:text-3xl font-semibold mb-6 h-[40px] flex items-center justify-center"
-        >
-          <span className="text-slate-400 mr-2">I'm a</span>
-          <TypeAnimation
-            sequence={[
-              'AI/ML Engineer', 2000,
-              'Software Developer', 2000,
-              'Open Source Contributor', 2000,
-              'Hackathon Builder', 2000,
-              'Future Startup Founder', 2000,
-            ]}
-            wrapper="span"
-            speed={40}
-            repeat={Infinity}
-            className="gradient-text-static"
-          />
-        </motion.div>
-
-        {/* Tagline */}
-        <motion.p
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ delay: 0.9, duration: 0.6 }}
-          className="text-lg md:text-xl text-slate-400 max-w-2xl mx-auto mb-10 leading-relaxed"
-        >
-          Building intelligent solutions for real-world problems.
-        </motion.p>
-
-        {/* Buttons */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ delay: 1.1, duration: 0.6 }}
-          className="flex flex-wrap gap-4 justify-center"
-        >
-          <button onClick={scrollToProjects} className="btn-primary">
-            View Projects
-            <ArrowDown size={18} />
-          </button>
-          <a
-            href="/My_resume.pdf"
-            download
-            className="btn-outline"
+          {/* Profile Photo - Left */}
+          <motion.div
+            initial={{ opacity: 0, x: -40, scale: 0.9 }}
+            animate={{ opacity: 1, x: 0, scale: 1 }}
+            transition={{ delay: 0.3, duration: 0.7 }}
+            className="flex-shrink-0"
           >
-            <Download size={18} />
-            My Resume
-          </a>
-          <button onClick={scrollToContact} className="btn-outline">
-            <Send size={18} />
-            Contact Me
-          </button>
-        </motion.div>
+            <div className="relative">
+              <div className="w-48 h-48 md:w-60 md:h-60 rounded-full overflow-hidden border-2 border-primary/40 shadow-2xl">
+                <img
+                  src="/DA_image.jpeg"
+                  alt="Dhanush Ananda"
+                  className="w-full h-full object-cover"
+                />
+              </div>
+
+              {/* Photo Glow */}
+              <div className="absolute inset-0 rounded-full bg-primary/20 blur-3xl -z-10" />
+            </div>
+          </motion.div>
+
+          {/* Existing Hero Content - Right */}
+          <div className="text-center md:text-left max-w-3xl">
+
+            {/* Badge */}
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: 0.2, duration: 0.6 }}
+              className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass mb-8"
+            >
+              <span className="w-2 h-2 rounded-full bg-green-400 animate-pulse" />
+              <span className="text-sm text-slate-400 font-medium">
+                Open to Opportunities
+              </span>
+            </motion.div>
+
+            {/* Name */}
+            <motion.h1
+              initial={{ opacity: 0, y: 30 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: 0.4, duration: 0.7 }}
+              className="text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-black tracking-tight mb-6 leading-[1.1]"
+            >
+              <span className="text-slate-100">Hi, I'm </span>
+              <br />
+              <span className="gradient-text">Dhanush Ananda</span>
+            </motion.h1>
+
+            {/* Typing Animation */}
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: 0.7, duration: 0.6 }}
+              className="text-xl sm:text-2xl md:text-3xl font-semibold mb-6 h-[40px] flex items-center justify-center md:justify-start"
+            >
+              <span className="text-slate-400 mr-2">I'm a</span>
+
+              <TypeAnimation
+                sequence={[
+                  'AI/ML Engineer', 2000,
+                  'Software Developer', 2000,
+                  'Team Leader', 2000,
+                  'Hackathon Builder', 2000,
+                  'Tech Enthusiast', 2000,
+                ]}
+                wrapper="span"
+                speed={40}
+                repeat={Infinity}
+                className="gradient-text-static"
+              />
+            </motion.div>
+
+            {/* Tagline */}
+            <motion.p
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: 0.9, duration: 0.6 }}
+              className="text-lg md:text-xl text-slate-400 max-w-2xl mx-auto md:mx-0 mb-10 leading-relaxed"
+            >
+              Building intelligent solutions for real-world problems.
+            </motion.p>
+
+            {/* Buttons */}
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: 1.1, duration: 0.6 }}
+              className="flex flex-wrap gap-4 justify-center md:justify-start"
+            >
+              <button onClick={scrollToProjects} className="btn-primary">
+                View Projects
+                <ArrowDown size={18} />
+              </button>
+
+              <a
+                href="/My_resume.pdf"
+                download
+                className="btn-outline"
+              >
+                <Download size={18} />
+                My Resume
+              </a>
+
+              <button onClick={scrollToContact} className="btn-outline">
+                <Send size={18} />
+                Contact Me
+              </button>
+            </motion.div>
+
+          </div>
+        </div>
       </div>
 
       {/* Scroll Indicator */}

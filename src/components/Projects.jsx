@@ -3,7 +3,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { ExternalLink, Brain, Globe, Wrench } from 'lucide-react';
 import { FaGithub } from 'react-icons/fa';
 
-const categories = ['All', 'AI/ML', 'Web'];
+const categories = ['ALL'];
 
 const projects = [
   {
@@ -11,7 +11,6 @@ const projects = [
     description:
       'A modern e-commerce platform delivering a smooth and interactive online shopping experience',
     tech: ['React', 'Tailwind CSS', 'JavaScript', 'APIs/JSON Data'],
-    category: 'Web',
     github: 'https://github.com/Dhanush444455555/SwiftCart.git',
     demo: 'https://swiftcart-frontend-hazel.vercel.app/',
     gradient: 'from-blue-500/20 to-cyan-500/20',
@@ -22,7 +21,6 @@ const projects = [
     description:
       'A modern cloud-inspired file management platform focused on seamless file organization, accessibility, and intuitive user experience.',
     tech: ['React', 'Tailwind CSS', 'JavaScript', 'HTML/CSS'],
-    category: 'Web',
     github: 'https://github.com/dhanushananda/cloudshare',
     demo: 'https://fancy-squirrel-e261a2.netlify.app/',
     gradient: 'from-purple-500/20 to-pink-500/20',
@@ -33,7 +31,6 @@ const projects = [
     description:
       'Precision agriculture platform leveraging computer vision and ML to detect crop diseases, predict yields, and optimize farming practices.',
     tech: ['Python', 'OpenCV', 'Scikit-learn', 'FastAPI'],
-    category: 'AI/ML',
     github: 'https://github.com/dhanushananda',
     demo: '#',
     gradient: 'from-green-500/20 to-emerald-500/20',
@@ -44,7 +41,6 @@ const projects = [
     description:
       'A Progressive Web App that enables users to upload PDFs, listen to content using text-to-speech, navigate with voice commands, auto-scroll pages, and manage documents through a personalized bookshelf.',
     tech: ['React', 'Tailwind CSS', 'Node.js', 'MongoDB', 'PDF.js', 'PWA'],
-    category: 'AI/Accessibility',
     github: 'https://github.com/Dhanush-090/Voice-pdf-reader.git',
     demo: 'https://voice-pdf-reader.onrender.com',
     gradient: 'from-rose-500/20 to-red-500/20',
@@ -53,12 +49,9 @@ const projects = [
 ];
 
 const getCategoryIcon = (cat) => {
-  switch (cat) {
-    case 'AI/ML': return Brain;
-    case 'Web': return Globe;
-    default: return Brain;
-  }
+  return Globe;
 };
+
 
 export default function Projects() {
   const [activeFilter, setActiveFilter] = useState('All');
