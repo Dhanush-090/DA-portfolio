@@ -44,7 +44,7 @@ export default function Hero() {
               </div>
 
               {/* Photo Glow */}
-              <div className="absolute inset-0 rounded-full bg-primary/20 blur-3xl -z-10" />
+              <div className="absolute inset-0 rounded-full bg-primary/10 blur-2xl -z-10" />
             </div>
           </motion.div>
 
@@ -90,8 +90,8 @@ export default function Hero() {
                   'AI/ML Engineer', 2000,
                   'Software Developer', 2000,
                   'Team Leader', 2000,
-                  'Hackathon Builder', 2000,
-                  'Tech Enthusiast', 2000,
+                  'Problem Solver', 2000,
+                  'Tech Innovator', 2000,
                 ]}
                 wrapper="span"
                 speed={40}

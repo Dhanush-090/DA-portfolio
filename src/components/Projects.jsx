@@ -1,66 +1,64 @@
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { ExternalLink, Brain, Globe, Wrench } from 'lucide-react';
+import { ExternalLink, Brain, Globe, Mic, Car, ShoppingCart, Cloud } from 'lucide-react';
 import { FaGithub } from 'react-icons/fa';
-
-const categories = ['ALL'];
 
 const projects = [
   {
-    title: 'Swiftcart',
+    title: 'Voice PDF Reader',
     description:
-      'A modern e-commerce platform delivering a smooth and interactive online shopping experience',
+      'An accessibility-focused Progressive Web App that enables users to read PDFs hands-free using text-to-speech and voice commands. Includes auto-scroll, PDF navigation, authentication, bookshelf management, and dark/focus modes.',
+    tech: ['React', 'Tailwind CSS', 'Node.js', 'Express', 'MongoDB', 'PDF.js', 'PWA', 'Web Speech API'],
+    github: 'https://github.com/Dhanush-090/Voice-pdf-reader.git',
+    demo: 'https://voice-pdf-reader.onrender.com',
+    gradient: 'from-rose-500/20 to-red-500/20',
+    iconColor: '#ef4444',
+    Icon: Mic,
+    category: 'AI / Accessibility',
+    achievement: null,
+  },
+  {
+    title: 'Emergency Corridor Optimization',
+    description:
+      'A smart-city traffic optimization system combining classical machine learning and hybrid quantum machine learning for congestion prediction, dynamic route optimization using A*, and emergency vehicle corridor simulation using SUMO.',
+    tech: ['Python', 'Scikit-learn', 'PennyLane', 'A* Algorithm', 'SUMO'],
+    github: 'https://github.com/Dhanush-090',
+    demo: null,
+    gradient: 'from-green-500/20 to-emerald-500/20',
+    iconColor: '#10b981',
+    Icon: Car,
+    category: 'AI/ML · Research',
+    achievement: null,
+  },
+  {
+    title: 'SwiftCart',
+    description:
+      'A smart retail application developed using React, Node.js, and MongoDB, focused on improving the retail shopping experience through a responsive, user-friendly web platform.',
     tech: ['React', 'Tailwind CSS', 'JavaScript', 'APIs/JSON Data'],
     github: 'https://github.com/Dhanush444455555/SwiftCart.git',
     demo: 'https://swiftcart-frontend-hazel.vercel.app/',
     gradient: 'from-blue-500/20 to-cyan-500/20',
     iconColor: '#0ea5e9',
+    Icon: ShoppingCart,
+    category: 'Full Stack',
+    achievement: '🏆 3rd Place — Inno-Hack',
   },
   {
-    title: 'Cloudshare',
+    title: 'CloudShare',
     description:
-      'A modern cloud-inspired file management platform focused on seamless file organization, accessibility, and intuitive user experience.',
-    tech: ['React', 'Tailwind CSS', 'JavaScript', 'HTML/CSS'],
+      'A cloud-based file sharing platform enabling authenticated users to upload, store, and manage files using Firebase services. Features clean UI, secure authentication, and reliable cloud storage.',
+    tech: ['React', 'Tailwind CSS', 'JavaScript', 'Firebase'],
     github: 'https://github.com/dhanushananda/cloudshare',
     demo: 'https://fancy-squirrel-e261a2.netlify.app/',
     gradient: 'from-purple-500/20 to-pink-500/20',
     iconColor: '#8b5cf6',
-  },
-  {
-    title: 'AI Agriculture Assistant',
-    description:
-      'Precision agriculture platform leveraging computer vision and ML to detect crop diseases, predict yields, and optimize farming practices.',
-    tech: ['Python', 'OpenCV', 'Scikit-learn', 'FastAPI'],
-    github: 'https://github.com/dhanushananda',
-    demo: '#',
-    gradient: 'from-green-500/20 to-emerald-500/20',
-    iconColor: '#10b981',
-  },
-  {
-    title: 'Voice PDF Reader',
-    description:
-      'A Progressive Web App that enables users to upload PDFs, listen to content using text-to-speech, navigate with voice commands, auto-scroll pages, and manage documents through a personalized bookshelf.',
-    tech: ['React', 'Tailwind CSS', 'Node.js', 'MongoDB', 'PDF.js', 'PWA'],
-    github: 'https://github.com/Dhanush-090/Voice-pdf-reader.git',
-    demo: 'https://voice-pdf-reader.onrender.com',
-    gradient: 'from-rose-500/20 to-red-500/20',
-    iconColor: '#ef4444',
+    Icon: Cloud,
+    category: 'Full Stack',
+    achievement: null,
   },
 ];
 
-const getCategoryIcon = (cat) => {
-  return Globe;
-};
-
-
 export default function Projects() {
-  const [activeFilter, setActiveFilter] = useState('All');
-
-  const filtered =
-    activeFilter === 'All'
-      ? projects
-      : projects.filter((p) => p.category === activeFilter);
-
   return (
     <section id="projects" className="section-padding relative">
       <div className="absolute bottom-0 left-0 w-[500px] h-[500px] rounded-full bg-primary/3 blur-[150px] pointer-events-none" />
@@ -79,38 +77,15 @@ export default function Projects() {
           </p>
           <h2 className="section-title gradient-text">Featured Projects</h2>
           <p className="section-subtitle">
-            A selection of projects that showcase my passion for building intelligent, impactful solutions.
+            A selection of projects that showcase my interest in building practical, intelligent solutions.
           </p>
         </motion.div>
 
-        {/* Filter Tabs */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ delay: 0.2, duration: 0.5 }}
-          className="flex justify-center gap-2 mb-12 flex-wrap"
-        >
-          {categories.map((cat) => (
-            <button
-              key={cat}
-              onClick={() => setActiveFilter(cat)}
-              className={`px-5 py-2.5 rounded-xl text-sm font-semibold transition-all duration-300 cursor-pointer border-none ${activeFilter === cat
-                ? 'bg-primary/15 text-primary border border-primary/30'
-                : 'bg-white/3 text-slate-400 hover:text-slate-200 hover:bg-white/5'
-                }`}
-              style={activeFilter === cat ? { border: '1px solid rgba(14,165,233,0.3)' } : {}}
-            >
-              {cat}
-            </button>
-          ))}
-        </motion.div>
-
         {/* Project Grid */}
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="grid md:grid-cols-2 gap-6">
           <AnimatePresence mode="popLayout">
-            {filtered.map((project, i) => {
-              const CategoryIcon = getCategoryIcon(project.category);
+            {projects.map((project, i) => {
+              const { Icon } = project;
               return (
                 <motion.div
                   key={project.title}
@@ -131,7 +106,7 @@ export default function Projects() {
                         className="w-11 h-11 rounded-xl flex items-center justify-center transition-transform duration-300 group-hover:scale-110 group-hover:rotate-3"
                         style={{ background: `${project.iconColor}15` }}
                       >
-                        <CategoryIcon size={22} style={{ color: project.iconColor }} />
+                        <Icon size={22} style={{ color: project.iconColor }} />
                       </div>
                       <span className="text-xs font-mono text-slate-500 px-3 py-1 rounded-full bg-white/5">
                         {project.category}
@@ -142,6 +117,14 @@ export default function Projects() {
                     <h3 className="text-xl font-bold text-slate-100 mb-3 group-hover:text-primary transition-colors duration-300">
                       {project.title}
                     </h3>
+
+                    {/* Achievement Badge */}
+                    {project.achievement && (
+                      <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold mb-3"
+                        style={{ background: 'rgba(245,158,11,0.12)', color: '#f59e0b', border: '1px solid rgba(245,158,11,0.25)' }}>
+                        {project.achievement}
+                      </div>
+                    )}
 
                     {/* Description */}
                     <p className="text-slate-400 text-sm leading-relaxed mb-5">
@@ -169,17 +152,19 @@ export default function Projects() {
                         className="flex items-center gap-2 px-4 py-2 rounded-lg bg-white/5 text-slate-300 text-sm font-medium hover:bg-white/10 hover:text-white transition-all duration-300 no-underline"
                       >
                         <FaGithub size={16} />
-                        Code
+                        GitHub
                       </a>
-                      <a
-                        href={project.demo}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="flex items-center gap-2 px-4 py-2 rounded-lg bg-primary/10 text-primary text-sm font-medium hover:bg-primary/20 transition-all duration-300 no-underline"
-                      >
-                        <ExternalLink size={16} />
-                        Live Demo
-                      </a>
+                      {project.demo && (
+                        <a
+                          href={project.demo}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="flex items-center gap-2 px-4 py-2 rounded-lg bg-primary/10 text-primary text-sm font-medium hover:bg-primary/20 transition-all duration-300 no-underline"
+                        >
+                          <ExternalLink size={16} />
+                          Live Demo
+                        </a>
+                      )}
                     </div>
                   </div>
                 </motion.div>

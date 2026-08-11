@@ -1,11 +1,31 @@
 import { motion } from 'framer-motion';
-import { Code2, Brain, Lightbulb, Rocket } from 'lucide-react';
+import { Brain, Users, Lightbulb, Rocket } from 'lucide-react';
 
 const highlights = [
-  { icon: Brain, label: 'AI/ML Engineer', color: '#0ea5e9' },
-  { icon: Code2, label: 'Full Stack Developer', color: '#8b5cf6' },
-  { icon: Lightbulb, label: 'Problem Solver', color: '#06b6d4' },
-  { icon: Rocket, label: 'Innovation Driven', color: '#f59e0b' },
+  {
+    icon: Brain,
+    label: 'Problem Solver',
+    sub: 'DSA • Algorithms • Analytical Thinking',
+    color: '#0ea5e9',
+  },
+  {
+    icon: Users,
+    label: 'Team Leader',
+    sub: 'Collaboration • Communication • Project Coordination',
+    color: '#8b5cf6',
+  },
+  {
+    icon: Lightbulb,
+    label: 'Research & Innovation',
+    sub: 'AI/ML • Quantum ML • Smart City Solutions',
+    color: '#06b6d4',
+  },
+  {
+    icon: Rocket,
+    label: 'Hackathon Builder',
+    sub: 'Rapid Prototyping • Teamwork • Problem Solving',
+    color: '#f59e0b',
+  },
 ];
 
 export default function About() {
@@ -37,25 +57,41 @@ export default function About() {
           >
             <div className="glass rounded-2xl p-8">
               <p className="text-slate-300 leading-relaxed text-lg mb-4">
-                I'm a passionate <span className="text-primary font-semibold">AI/ML and Software Engineering</span> student
-                driven by curiosity and a relentless desire to build technology that makes a real impact. I specialize in
-                crafting intelligent solutions — from <span className="text-secondary font-semibold">machine learning models</span> to
-                full-stack applications — that solve real-world problems.
+                I'm a{' '}
+                <span className="text-primary font-semibold">
+                  Computer Science student
+                </span>{' '}
+                with a genuine interest in{' '}
+                <span className="text-secondary font-semibold">
+                  AI/ML and software development
+                </span>
+                . I like figuring out how things work by building them — whether
+                that's a machine learning model, a web application, or a
+                quick prototype for a hackathon.
               </p>
               <p className="text-slate-400 leading-relaxed">
-                My journey spans hackathons, open-source contributions, and building scalable applications. I'm deeply
-                interested in <span className="text-accent">artificial intelligence, data science, and startup innovation</span>.
-                I believe in learning by doing — every project I undertake is a step toward creating impactful technology
-                products that can reach and transform millions of lives.
+                My experience spans{' '}
+                <span className="text-accent">
+                  open-source contributions, hackathons, and side projects
+                </span>{' '}
+                that explore practical applications of AI and full-stack
+                development. I'm particularly drawn to problems where software
+                can make everyday tasks easier or more accessible.
               </p>
             </div>
 
             <div className="glass rounded-2xl p-8">
               <p className="text-slate-400 leading-relaxed">
-                When I'm not coding, you'll find me exploring cutting-edge AI research papers, participating in hackathons,
-                contributing to open-source projects, or ideating on the next big startup idea. I'm on a mission to bridge
-                the gap between <span className="text-primary font-medium">advanced AI research</span> and
-                <span className="text-secondary font-medium"> practical, user-facing products</span>.
+                Outside of coursework, I spend time exploring{' '}
+                <span className="text-primary font-medium">
+                  AI/ML research
+                </span>
+                , working through data structures and algorithms, and
+                contributing to open-source projects through{' '}
+                <span className="text-secondary font-medium">GSSoC</span>.
+                I enjoy working in teams and learning from the process of
+                shipping real projects — even when things don't go perfectly
+                the first time.
               </p>
             </div>
           </motion.div>
@@ -83,7 +119,10 @@ export default function About() {
                 >
                   <item.icon size={24} style={{ color: item.color }} />
                 </div>
-                <p className="text-sm font-semibold text-slate-300">{item.label}</p>
+                <p className="text-sm font-semibold text-slate-300 mb-1">
+                  {item.label}
+                </p>
+                <p className="text-xs text-slate-500 leading-snug">{item.sub}</p>
               </motion.div>
             ))}
           </motion.div>

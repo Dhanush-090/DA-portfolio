@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { Award, Code2, GraduationCap, GitBranch, Trophy, Medal, Star, Zap } from 'lucide-react';
+import { Award, Code2, GraduationCap, GitBranch, Trophy, Zap } from 'lucide-react';
 
 /* ───── Left Column: Experience ───── */
 const experiences = [
@@ -13,31 +13,22 @@ const experiences = [
     period: '2026',
   },
   {
-    title: 'Hackathon Participant',
-    org: 'Multiple National & Regional Hackathons',
-    description:
-      'Building innovative solutions under pressure, pitching ideas to judges, and collaborating with teams to create functional prototypes within tight deadlines.',
-    icon: Code2,
-    color: '#8b5cf6',
-    period: '2025 – Present',
-  },
-  {
-    title: 'Python for Data Science Certification',
+    title: 'Python for Data Science',
     org: 'Professional Certification',
     description:
-      'Completed comprehensive coursework covering Python programming, data manipulation, statistical analysis, and machine learning fundamentals.',
+      'Completed coursework covering Python programming, data manipulation, statistical analysis, and machine learning fundamentals.',
     icon: GraduationCap,
     color: '#06b6d4',
     period: '2025',
   },
   {
-    title: 'Active GitHub Learner',
-    org: 'Self-Driven Development',
+    title: 'Hackathon Participant',
+    org: 'Multiple National & Regional Hackathons',
     description:
-      'Consistently building and shipping projects on GitHub, learning new technologies, and maintaining a strong contribution streak through daily coding practice.',
-    icon: Award,
-    color: '#f59e0b',
-    period: 'Ongoing',
+      'Built functional prototypes under tight deadlines, pitched solutions to judges, and collaborated with cross-functional teams to solve real-world problems.',
+    icon: Code2,
+    color: '#8b5cf6',
+    period: '2025 – Present',
   },
 ];
 
@@ -47,34 +38,16 @@ const achievements = [
     title: '3rd Place — Inno-Hack',
     org: 'Sri Siddhartha Institute of Technology, Tumkur',
     description:
-      'Secured 3rd place in Inno-Hack, a 24-hour national level hackathon, for building SwiftCart — a modern e-commerce platform with seamless shopping experience.',
+      'Secured 3rd place in a 24-hour national-level hackathon for building SwiftCart — a smart retail web application with a seamless shopping experience.',
     icon: Trophy,
     color: '#f59e0b',
     period: '2025',
   },
   {
-    title: 'Top 10 Finalist — CodeStorm',
-    org: 'State-Level Coding Competition',
-    description:
-      'Competed against 200+ teams and secured a top-10 finish by solving complex algorithmic challenges and building a real-time AI-based solution within 6 hours.',
-    icon: Medal,
-    color: '#8b5cf6',
-    period: '2025',
-  },
-  {
-    title: 'Best Innovation Award',
-    org: 'College Tech Fest — TechVista',
-    description:
-      'Won the Best Innovation award for presenting an AI-powered rural health assistant that leverages NLP to provide accessible healthcare guidance.',
-    icon: Star,
-    color: '#0ea5e9',
-    period: '2024',
-  },
-  {
     title: '5-Star Python Badge',
     org: 'HackerRank',
     description:
-      'Achieved a 5-star rating in Python on HackerRank by solving 100+ challenges spanning data structures, algorithms, and problem-solving fundamentals.',
+      'Achieved a 5-star rating in Python on HackerRank by solving 100+ challenges across data structures, algorithms, and problem-solving.',
     icon: Zap,
     color: '#06b6d4',
     period: '2024',
@@ -123,9 +96,7 @@ function TimelineColumn({ items, side }) {
               <h3 className="text-base font-bold text-slate-100 mb-1 leading-snug">
                 {item.title}
               </h3>
-              <p className="text-xs text-primary font-medium mb-2">
-                {item.org}
-              </p>
+              <p className="text-xs text-primary font-medium mb-2">{item.org}</p>
               <p className="text-sm text-slate-400 leading-relaxed">
                 {item.description}
               </p>
@@ -156,7 +127,7 @@ export default function Experience() {
           <p className="text-primary font-mono text-sm mb-3 tracking-widest uppercase">
             — Journey
           </p>
-          <h2 className="section-title gradient-text">Experience & Achievements</h2>
+          <h2 className="section-title gradient-text">Experience &amp; Achievements</h2>
           <p className="section-subtitle">
             Milestones, certifications, and experiences that have shaped my journey as a developer.
           </p>

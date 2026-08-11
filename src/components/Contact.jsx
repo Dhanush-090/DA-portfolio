@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { motion } from 'framer-motion';
 import { Send, Mail, MapPin } from 'lucide-react';
-import { FaGithub, FaLinkedinIn, FaTwitter } from 'react-icons/fa';
+import { FaGithub, FaLinkedinIn } from 'react-icons/fa';
 
 export default function Contact() {
   const [formData, setFormData] = useState({ name: '', email: '', message: '' });
@@ -47,7 +47,6 @@ export default function Contact() {
   const socials = [
     { icon: FaGithub, href: 'https://github.com/Dhanush-090', label: 'GitHub', color: '#e2e8f0' },
     { icon: FaLinkedinIn, href: 'https://www.linkedin.com/in/dhanush-ananda-31452432b/', label: 'LinkedIn', color: '#0077b5' },
-    { icon: FaTwitter, href: 'https://twitter.com/dhanupru7', label: 'Twitter/X', color: '#1da1f2' },
     { icon: Mail, href: 'mailto:dhanushananda745@gmail.com', label: 'Email', color: '#0ea5e9' },
   ];
 
@@ -209,7 +208,7 @@ export default function Contact() {
                 </span>
               </div>
               <p className="text-xs text-slate-500">
-                Open to internships, collaborations, and freelance projects
+                Open to internships &amp; collaborations
               </p>
             </div>
           </motion.div>

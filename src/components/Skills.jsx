@@ -1,48 +1,56 @@
 import { motion } from 'framer-motion';
 import {
-  SiPython, SiCplusplus, SiMysql,
-  SiNumpy, SiPandas, SiScikitlearn, SiC, SiOpencv,
-  SiReact, SiFastapi, SiGit, SiGithub, SiFirebase,
-  SiJupyter, SiLinux, SiDocker,
+  SiPython, SiCplusplus,
+  SiNumpy, SiPandas, SiScikitlearn, SiC,
+  SiReact, SiNodedotjs, SiExpress, SiTailwindcss,
+  SiMongodb, SiFirebase,
+  SiGit, SiGithub, SiDocker, SiVite, SiJupyter,
+  SiJavascript,
 } from 'react-icons/si';
 import { FaJava } from 'react-icons/fa';
 import { Brain, BarChart3, Globe, Wrench, Code2 } from 'lucide-react';
 
 const skillCategories = [
   {
-    title: 'Programming',
-    icon: Brain,
+    title: 'Languages',
+    icon: Code2,
     color: '#0ea5e9',
     skills: [
       { name: 'Python', icon: SiPython },
-      { name: 'C++', icon: SiCplusplus },
       { name: 'Java', icon: FaJava },
-      { name: 'SQL', icon: SiMysql },
+      { name: 'C++', icon: SiCplusplus },
       { name: 'C', icon: SiC },
+      { name: 'JavaScript', icon: SiJavascript },
     ],
   },
   {
     title: 'AI / ML',
-    icon: BarChart3,
+    icon: Brain,
     color: '#8b5cf6',
     skills: [
-      { name: 'NumPy', icon: SiNumpy },
-      { name: 'Pandas', icon: SiPandas },
       { name: 'Scikit-learn', icon: SiScikitlearn },
-      { name: 'OpenCV', icon: SiOpencv },
-      { name: 'Machine Learning', icon: Brain },
-      { name: 'Data Analysis', icon: BarChart3 },
+      { name: 'Pandas', icon: SiPandas },
+      { name: 'NumPy', icon: SiNumpy },
+      { name: 'Matplotlib', icon: BarChart3 },
     ],
   },
   {
-    title: 'Development',
+    title: 'Web Development',
     icon: Globe,
     color: '#06b6d4',
     skills: [
       { name: 'React', icon: SiReact },
-      { name: 'FastAPI', icon: SiFastapi },
-      { name: 'Git & GitHub', icon: SiGit },
-      { name: 'APIs', icon: Globe },
+      { name: 'Node.js', icon: SiNodedotjs },
+      { name: 'Express', icon: SiExpress },
+      { name: 'Tailwind CSS', icon: SiTailwindcss },
+    ],
+  },
+  {
+    title: 'Databases & Cloud',
+    icon: BarChart3,
+    color: '#10b981',
+    skills: [
+      { name: 'MongoDB', icon: SiMongodb },
       { name: 'Firebase', icon: SiFirebase },
     ],
   },
@@ -51,10 +59,11 @@ const skillCategories = [
     icon: Wrench,
     color: '#f59e0b',
     skills: [
-      { name: 'VS Code', icon: Code2 },
-      { name: 'Jupyter', icon: SiJupyter },
-      { name: 'Linux', icon: SiLinux },
+      { name: 'Git', icon: SiGit },
+      { name: 'GitHub', icon: SiGithub },
       { name: 'Docker', icon: SiDocker },
+      { name: 'Vite', icon: SiVite },
+      { name: 'Jupyter', icon: SiJupyter },
     ],
   },
 ];
@@ -77,21 +86,21 @@ export default function Skills() {
           <p className="text-primary font-mono text-sm mb-3 tracking-widest uppercase">
             — Tech Stack
           </p>
-          <h2 className="section-title gradient-text">Skills & Technologies</h2>
+          <h2 className="section-title gradient-text">Skills &amp; Technologies</h2>
           <p className="section-subtitle">
             A constantly evolving toolkit spanning AI/ML, full-stack development, and beyond.
           </p>
         </motion.div>
 
-        {/* Skill Categories */}
-        <div className="grid sm:grid-cols-2 gap-6">
+        {/* Skill Categories — 2-col on sm+, 3-col on lg for 5 cards */}
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {skillCategories.map((category, catIdx) => (
             <motion.div
               key={category.title}
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: '-50px' }}
-              transition={{ delay: catIdx * 0.15, duration: 0.5 }}
+              transition={{ delay: catIdx * 0.12, duration: 0.5 }}
               className="skill-card group"
             >
               {/* Category Header */}
