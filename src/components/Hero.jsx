@@ -56,10 +56,10 @@ export default function Hero() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.2, duration: 0.6 }}
-              className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass mb-8"
+              className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass mb-8 border border-primary/20"
             >
-              <span className="w-2 h-2 rounded-full bg-green-400 animate-pulse" />
-              <span className="text-sm text-slate-400 font-medium">
+              <span className="w-2 h-2 rounded-full bg-primary animate-pulse shadow-[0_0_8px_#f5c518]" />
+              <span className="text-sm text-slate-300 font-medium">
                 Open to Opportunities
               </span>
             </motion.div>

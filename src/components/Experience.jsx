@@ -4,21 +4,12 @@ import { Award, Code2, GraduationCap, GitBranch, Trophy, Zap } from 'lucide-reac
 /* ───── Left Column: Experience ───── */
 const experiences = [
   {
-    title: 'Open Source Contributor',
-    org: "GSSoC'26 — GirlScript Summer of Code",
-    description:
-      'Contributing to impactful open-source projects, collaborating with a global developer community, and improving codebases through meaningful pull requests.',
-    icon: GitBranch,
-    color: '#0ea5e9',
-    period: '2026',
-  },
-  {
     title: 'Python for Data Science',
     org: 'Professional Certification',
     description:
       'Completed coursework covering Python programming, data manipulation, statistical analysis, and machine learning fundamentals.',
     icon: GraduationCap,
-    color: '#06b6d4',
+    color: '#fbbf24',
     period: '2025',
   },
   {
@@ -27,7 +18,7 @@ const experiences = [
     description:
       'Built functional prototypes under tight deadlines, pitched solutions to judges, and collaborated with cross-functional teams to solve real-world problems.',
     icon: Code2,
-    color: '#8b5cf6',
+    color: '#d4a017',
     period: '2025 – Present',
   },
 ];
@@ -40,7 +31,7 @@ const achievements = [
     description:
       'Secured 3rd place in a 24-hour national-level hackathon for building SwiftCart — a smart retail web application with a seamless shopping experience.',
     icon: Trophy,
-    color: '#f59e0b',
+    color: '#f5c518',
     period: '2025',
   },
   {
@@ -49,7 +40,7 @@ const achievements = [
     description:
       'Achieved a 5-star rating in Python on HackerRank by solving 100+ challenges across data structures, algorithms, and problem-solving.',
     icon: Zap,
-    color: '#06b6d4',
+    color: '#c8910a',
     period: '2024',
   },
 ];

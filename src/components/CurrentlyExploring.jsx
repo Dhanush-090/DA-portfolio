@@ -9,7 +9,7 @@ const topics = [
   'AI Research',
 ];
 
-const colors = ['#0ea5e9', '#8b5cf6', '#06b6d4', '#10b981', '#f59e0b'];
+const colors = ['#f5c518', '#d4a017', '#fbbf24', '#e6a800', '#c8910a'];
 
 export default function CurrentlyExploring() {
   return (

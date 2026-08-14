@@ -20,7 +20,7 @@ export default function ScrollProgress() {
         className="h-full rounded-r-full transition-all duration-150"
         style={{
           width: `${scrollProgress}%`,
-          background: 'linear-gradient(90deg, #0ea5e9, #8b5cf6, #06b6d4)',
+          background: 'linear-gradient(90deg, #f5c518, #d4a017, #fbbf24)',
         }}
       />
     </div>

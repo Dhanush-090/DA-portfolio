@@ -4,6 +4,7 @@ import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import About from './components/About';
 import Skills from './components/Skills';
+import EducationLeadership from './components/EducationLeadership';
 import Projects from './components/Projects';
 import Experience from './components/Experience';
 
@@ -40,7 +41,7 @@ function LoadingScreen({ onComplete }) {
           animate={{ width: 120 }}
           transition={{ delay: 0.5, duration: 1.2, ease: 'easeInOut' }}
           className="h-[2px] mx-auto rounded-full"
-          style={{ background: 'linear-gradient(90deg, #0ea5e9, #8b5cf6)' }}
+          style={{ background: 'linear-gradient(90deg, #f5c518, #d4a017)' }}
         />
         <motion.p
           initial={{ opacity: 0 }}
@@ -72,6 +73,7 @@ export default function App() {
           <main>
             <Hero />
             <About />
+            <EducationLeadership />
             <Skills />
             <Projects />
             <Experience />

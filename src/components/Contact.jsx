@@ -46,8 +46,8 @@ export default function Contact() {
 
   const socials = [
     { icon: FaGithub, href: 'https://github.com/Dhanush-090', label: 'GitHub', color: '#e2e8f0' },
-    { icon: FaLinkedinIn, href: 'https://www.linkedin.com/in/dhanush-ananda-31452432b/', label: 'LinkedIn', color: '#0077b5' },
-    { icon: Mail, href: 'mailto:dhanushananda745@gmail.com', label: 'Email', color: '#0ea5e9' },
+    { icon: FaLinkedinIn, href: 'https://www.linkedin.com/in/dhanush-ananda-31452432b/', label: 'LinkedIn', color: '#d4a017' },
+    { icon: Mail, href: 'mailto:dhanushananda745@gmail.com', label: 'Email', color: '#f5c518' },
   ];
 
   return (
@@ -200,9 +200,9 @@ export default function Contact() {
             </div>
 
             {/* Availability */}
-            <div className="glass rounded-2xl p-6 text-center">
+            <div className="glass rounded-2xl p-6 text-center border border-primary/20">
               <div className="flex items-center justify-center gap-2 mb-2">
-                <span className="w-2.5 h-2.5 rounded-full bg-green-400 animate-pulse" />
+                <span className="w-2.5 h-2.5 rounded-full bg-primary animate-pulse shadow-[0_0_8px_#f5c518]" />
                 <span className="text-sm font-semibold text-slate-300">
                   Available for opportunities
                 </span>

@@ -6,25 +6,25 @@ const highlights = [
     icon: Brain,
     label: 'Problem Solver',
     sub: 'DSA • Algorithms • Analytical Thinking',
-    color: '#0ea5e9',
+    color: '#f5c518',
   },
   {
     icon: Users,
     label: 'Team Leader',
     sub: 'Collaboration • Communication • Project Coordination',
-    color: '#8b5cf6',
+    color: '#d4a017',
   },
   {
     icon: Lightbulb,
     label: 'Research & Innovation',
     sub: 'AI/ML • Quantum ML • Smart City Solutions',
-    color: '#06b6d4',
+    color: '#fbbf24',
   },
   {
     icon: Rocket,
     label: 'Hackathon Builder',
     sub: 'Rapid Prototyping • Teamwork • Problem Solving',
-    color: '#f59e0b',
+    color: '#c8910a',
   },
 ];
 
@@ -87,8 +87,7 @@ export default function About() {
                   AI/ML research
                 </span>
                 , working through data structures and algorithms, and
-                contributing to open-source projects through{' '}
-                <span className="text-secondary font-medium">GSSoC</span>.
+                contributing to open-source projects.
                 I enjoy working in teams and learning from the process of
                 shipping real projects — even when things don't go perfectly
                 the first time.

@@ -7,14 +7,14 @@ export default {
   theme: {
     extend: {
       colors: {
-        primary: '#0ea5e9',
-        secondary: '#8b5cf6',
-        accent: '#06b6d4',
+        primary: '#f5c518',
+        secondary: '#d4a017',
+        accent: '#fbbf24',
         dark: {
-          900: '#050816',
-          800: '#0a0f2c',
-          700: '#111638',
-          600: '#1a1f4a',
+          900: '#0a0a0a',
+          800: '#111111',
+          700: '#1a1a1a',
+          600: '#222222',
         },
       },
       fontFamily: {
@@ -35,8 +35,8 @@ export default {
           '50%': { transform: 'translateY(-20px)' },
         },
         glow: {
-          '0%': { boxShadow: '0 0 20px rgba(14, 165, 233, 0.3)' },
-          '100%': { boxShadow: '0 0 40px rgba(139, 92, 246, 0.4)' },
+          '0%': { boxShadow: '0 0 20px rgba(245, 197, 24, 0.3)' },
+          '100%': { boxShadow: '0 0 40px rgba(212, 160, 23, 0.4)' },
         },
         gradient: {
           '0%, 100%': { backgroundPosition: '0% 50%' },

@@ -14,7 +14,7 @@ const skillCategories = [
   {
     title: 'Languages',
     icon: Code2,
-    color: '#0ea5e9',
+    color: '#f5c518',
     skills: [
       { name: 'Python', icon: SiPython },
       { name: 'Java', icon: FaJava },
@@ -26,7 +26,7 @@ const skillCategories = [
   {
     title: 'AI / ML',
     icon: Brain,
-    color: '#8b5cf6',
+    color: '#d4a017',
     skills: [
       { name: 'Scikit-learn', icon: SiScikitlearn },
       { name: 'Pandas', icon: SiPandas },
@@ -37,7 +37,7 @@ const skillCategories = [
   {
     title: 'Web Development',
     icon: Globe,
-    color: '#06b6d4',
+    color: '#fbbf24',
     skills: [
       { name: 'React', icon: SiReact },
       { name: 'Node.js', icon: SiNodedotjs },
@@ -48,7 +48,7 @@ const skillCategories = [
   {
     title: 'Databases & Cloud',
     icon: BarChart3,
-    color: '#10b981',
+    color: '#e6a800',
     skills: [
       { name: 'MongoDB', icon: SiMongodb },
       { name: 'Firebase', icon: SiFirebase },
@@ -57,7 +57,7 @@ const skillCategories = [
   {
     title: 'Tools',
     icon: Wrench,
-    color: '#f59e0b',
+    color: '#c8910a',
     skills: [
       { name: 'Git', icon: SiGit },
       { name: 'GitHub', icon: SiGithub },

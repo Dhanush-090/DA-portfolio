@@ -17,9 +17,9 @@ export default function ParticleBackground() {
       background: { color: { value: 'transparent' } },
       fpsLimit: 60,
       particles: {
-        color: { value: ['#0ea5e9', '#8b5cf6', '#06b6d4'] },
+        color: { value: ['#f5c518', '#d4a017', '#fbbf24'] },
         links: {
-          color: '#0ea5e9',
+          color: '#f5c518',
           distance: 150,
           enable: true,
           opacity: 0.08,
