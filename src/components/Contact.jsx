@@ -52,8 +52,8 @@ export default function Contact() {
 
   return (
     <section id="contact" className="section-padding relative">
-      <div className="absolute bottom-0 right-0 w-[500px] h-[500px] rounded-full bg-primary/3 blur-[150px] pointer-events-none" />
-      <div className="absolute top-1/3 left-0 w-[300px] h-[300px] rounded-full bg-secondary/3 blur-[120px] pointer-events-none" />
+      <div className="absolute bottom-0 right-0 w-64 h-64 md:w-[500px] md:h-[500px] rounded-full bg-primary/3 blur-[150px] pointer-events-none" />
+      <div className="absolute top-1/3 left-0 w-64 h-64 md:w-[300px] md:h-[300px] rounded-full bg-secondary/3 blur-[120px] pointer-events-none" />
 
       <div className="max-w-5xl mx-auto px-6 relative z-10">
         {/* Header */}

@@ -103,8 +103,8 @@ function TimelineColumn({ items, side }) {
 export default function Experience() {
   return (
     <section id="experience" className="section-padding relative">
-      <div className="absolute top-1/2 left-0 w-[400px] h-[400px] rounded-full bg-secondary/3 blur-[150px] pointer-events-none" />
-      <div className="absolute bottom-0 right-0 w-[300px] h-[300px] rounded-full bg-primary/3 blur-[120px] pointer-events-none" />
+      <div className="absolute top-1/2 left-0 w-64 h-64 md:w-[400px] md:h-[400px] rounded-full bg-secondary/3 blur-[150px] pointer-events-none" />
+      <div className="absolute bottom-0 right-0 w-64 h-64 md:w-[300px] md:h-[300px] rounded-full bg-primary/3 blur-[120px] pointer-events-none" />
 
       <div className="max-w-6xl mx-auto px-6 relative z-10">
         {/* Header */}

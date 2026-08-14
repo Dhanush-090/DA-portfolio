@@ -72,7 +72,7 @@ export default function Skills() {
   return (
     <section id="skills" className="section-padding relative">
       {/* Background accent */}
-      <div className="absolute top-0 right-0 w-[400px] h-[400px] rounded-full bg-secondary/3 blur-[150px] pointer-events-none" />
+      <div className="absolute top-0 right-0 w-64 h-64 md:w-[400px] md:h-[400px] rounded-full bg-secondary/3 blur-[150px] pointer-events-none" />
 
       <div className="max-w-6xl mx-auto px-6 relative z-10">
         {/* Header */}

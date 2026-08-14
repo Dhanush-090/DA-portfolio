@@ -13,6 +13,7 @@ import CurrentlyExploring from './components/CurrentlyExploring';
 import Footer from './components/Footer';
 import ScrollProgress from './components/ScrollProgress';
 import CursorGlow from './components/CursorGlow';
+import ParticleBackground from './components/ParticleBackground';
 
 function LoadingScreen({ onComplete }) {
   useEffect(() => {
@@ -69,6 +70,7 @@ export default function App() {
         <>
           <CursorGlow />
           <ScrollProgress />
+          <ParticleBackground />
           <Navbar />
           <main>
             <Hero />

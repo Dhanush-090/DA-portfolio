@@ -42,7 +42,8 @@ export default function Navbar() {
     setMobileOpen(false);
     const el = document.getElementById(id);
     if (el) {
-      el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      const y = el.getBoundingClientRect().top + window.scrollY - 80;
+      window.scrollTo({ top: y, behavior: 'smooth' });
     }
   };
 
@@ -101,7 +102,7 @@ export default function Navbar() {
             initial={{ opacity: 0, height: 0 }}
             animate={{ opacity: 1, height: 'auto' }}
             exit={{ opacity: 0, height: 0 }}
-            className="md:hidden glass-strong border-t border-white/5"
+            className="md:hidden overflow-hidden glass-strong border-t border-white/5"
           >
             <div className="px-6 py-4 flex flex-col gap-2">
               {navLinks.map((link) => (

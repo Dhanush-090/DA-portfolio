@@ -1,7 +1,7 @@
 import { motion } from 'framer-motion';
 import { TypeAnimation } from 'react-type-animation';
 import { ArrowDown, Download, Send } from 'lucide-react';
-import ParticleBackground from './ParticleBackground';
+
 
 export default function Hero() {
   const scrollToProjects = () => {
@@ -14,14 +14,12 @@ export default function Hero() {
   return (
     <section
       id="hero"
-      className="relative min-h-screen flex items-center justify-center overflow-hidden"
+      className="relative min-h-screen flex flex-col items-center justify-center overflow-hidden py-24 md:py-0"
     >
-      {/* Particle Background */}
-      <ParticleBackground />
 
       {/* Ambient Glow Orbs */}
-      <div className="absolute top-1/4 left-1/4 w-[500px] h-[500px] rounded-full bg-primary/5 blur-[120px] pointer-events-none" />
-      <div className="absolute bottom-1/4 right-1/4 w-[400px] h-[400px] rounded-full bg-secondary/5 blur-[120px] pointer-events-none" />
+      <div className="absolute top-1/4 left-1/4 w-64 h-64 md:w-[500px] md:h-[500px] rounded-full bg-primary/5 blur-[120px] pointer-events-none" />
+      <div className="absolute bottom-1/4 right-1/4 w-64 h-64 md:w-[400px] md:h-[400px] rounded-full bg-secondary/5 blur-[120px] pointer-events-none" />
 
       {/* Content */}
       <div className="relative z-10 w-full max-w-6xl mx-auto px-6">
@@ -146,7 +144,7 @@ export default function Hero() {
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ delay: 2 }}
-        className="absolute bottom-8 left-1/2 -translate-x-1/2"
+        className="mt-12 md:mt-0 md:absolute md:bottom-8 md:left-1/2 md:-translate-x-1/2"
       >
         <motion.div
           animate={{ y: [0, 10, 0] }}

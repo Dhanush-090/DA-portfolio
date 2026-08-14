@@ -59,7 +59,7 @@ export default function ParticleBackground() {
   return (
     <Particles
       id="tsparticles"
-      className="absolute inset-0 z-0"
+      className="fixed inset-0 z-0"
       options={options}
     />
   );

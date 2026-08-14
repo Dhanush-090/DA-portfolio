@@ -61,7 +61,7 @@ const projects = [
 export default function Projects() {
   return (
     <section id="projects" className="section-padding relative">
-      <div className="absolute bottom-0 left-0 w-[500px] h-[500px] rounded-full bg-primary/3 blur-[150px] pointer-events-none" />
+      <div className="absolute bottom-0 left-0 w-64 h-64 md:w-[500px] md:h-[500px] rounded-full bg-primary/3 blur-[150px] pointer-events-none" />
 
       <div className="max-w-6xl mx-auto px-6 relative z-10">
         {/* Header */}
